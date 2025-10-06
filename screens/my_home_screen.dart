@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ui_expense_app/screens/widgets/credit_cards_section.dart';
 import 'package:ui_expense_app/screens/widgets/current_account_balance.dart';
 
 class MyHomeScreen extends StatelessWidget {
@@ -30,10 +31,13 @@ class MyHomeScreen extends StatelessWidget {
       ),
 
       body: Column(
+        crossAxisAlignment:
+            CrossAxisAlignment.start, // For left alignment (All)
         children: [
           // Current Accout Balance Section
           CurrentAccountBalance(),
           // Cards Section
+          CreditCardsSection(),
 
           // Account Manage
 
