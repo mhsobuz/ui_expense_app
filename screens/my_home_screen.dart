@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:ui_expense_app/screens/widgets/current_account_balance.dart';
 
 class MyHomeScreen extends StatelessWidget {
   const MyHomeScreen({super.key});
@@ -25,6 +26,18 @@ class MyHomeScreen extends StatelessWidget {
               //color: Colors.black,
             ),
           ),
+        ],
+      ),
+
+      body: Column(
+        children: [
+          // Current Accout Balance Section
+          CurrentAccountBalance(),
+          // Cards Section
+
+          // Account Manage
+
+          // Transections
         ],
       ),
     );
